@@ -1,0 +1,53 @@
+@import url('./fonts.css');
+
+/* Фирменные дизайн-токены Движения Первых */
+:root {
+  --pervye-red: #d90912;
+  --pervye-red-dark: #b3070e;
+  --pervye-blue: #3366cc;
+  --pervye-blue-soft: #eef3fc;
+  --pervye-black: #0e0e11;
+  --pervye-white: #ffffff;
+  --pervye-bg: #f6f7fb;
+  --pervye-border: #e3e6ef;
+  --pervye-muted: #5a6070;
+
+  /* Базовые шрифты брендбука */
+  --font-display: 'Pervye Extended', 'Unbounded', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Pervye Book', 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Дополнительные акцентные и тематические шрифты */
+  --font-poster: 'Dela Gothic One', var(--font-display);
+  --font-sport: 'Russo One', var(--font-display);
+  --font-tech: 'Tektur', var(--font-display);
+  --font-hand: 'Caveat', cursive;
+  --font-script: 'Marck Script', cursive;
+  --font-ui: 'Onest', var(--font-body);
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-card: 0 12px 32px rgba(14, 14, 17, 0.08);
+}
+
+.pervye-heading {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+
+.pervye-btn-primary {
+  font-family: var(--font-body);
+  font-weight: 600;
+  background: var(--pervye-red);
+  color: var(--pervye-white);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.pervye-btn-primary:hover {
+  background: var(--pervye-red-dark);
+}
